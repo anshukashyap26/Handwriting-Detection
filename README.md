@@ -28,23 +28,6 @@ The system uses a **CNN + Bi-LSTM** architecture for sequential character recogn
 
 ---
 
-## 📂 Repository Structure
-Handwriting-Detection/
-│
-├── src/ # core recognition + segmentation logic
-├── models/ # saved model weights
-├── data/ # sample handwritten data
-├── outputs/ # recognized text results
-│
-├── README.md
-├── requirements.txt
-└── .gitignore
-
-yaml
-Copy code
-
----
-
 ## ⚙️ Installation
 
 ```bash
